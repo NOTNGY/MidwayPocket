@@ -1,0 +1,6 @@
+.work/
+build/
+*.jks
+*.keystore
+__pycache__/
+dist/

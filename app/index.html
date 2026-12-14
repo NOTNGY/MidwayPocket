@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; connect-src 'none'; base-uri 'none'">
+<title>奇境随查 · Midway Pocket</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+ <div class="top">
+  <div class="brand"><svg viewBox="0 0 50 50" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M25 2 45 25 25 48 5 25Z M17 7 4 17l10 21m19-31 13 10-10 21"/><path fill="currentColor" d="m25 10 3.6 11.4L39 25l-10.4 3.6L25 40l-3.6-11.4L11 25l10.4-3.6Z"/><circle cx="25" cy="25" r="3" fill="#122425"/></svg><div>奇境随查<small>Midway Pocket</small></div></div>
+  <nav id="tabs"></nav>
+  <div class="actions">
+   <button data-act="home" title="主页" aria-label="主页"></button>
+   <button data-act="back" title="后退" aria-label="后退"></button>
+   <button data-act="forward" title="前进" aria-label="前进"></button>
+   <button data-act="pin" class="win" title="呼出置顶" aria-label="呼出置顶"></button>
+   <button data-act="theme" aria-label="切换主题"></button>
+   <button data-act="help" title="使用说明与设置" aria-label="使用说明与设置"></button>
+  </div>
+ </div>
+ <div id="floatbar" class="win">
+  <button data-act="drag">⠿　拖动</button><label>透明度 <input type="range" id="opacity" min="35" max="100" value="92"></label>
+  <button data-act="lock">锁定穿透</button><button data-act="exit">× 退出置顶</button>
+ </div>
+</header>
+<main id="scroll">
+ <section id="tools">
+  <label id="find"><span id="glass"></span><input type="search" id="query" autocomplete="off"></label>
+  <select id="heroFilter" aria-label="筛选适用英雄"></select>
+  <select id="kind" aria-label="筛选类型"></select>
+  <span id="count"></span>
+ </section>
+ <section id="order" hidden></section>
+ <section id="content"></section>
+ <div id="more" hidden></div>
+ <footer>点击查看详情　·　长按关联图标跳转　·　资料截至 2026.12.12</footer>
+</main>
+<div id="shade" hidden><article role="dialog" aria-modal="true" aria-label="详情"></article></div>
+<div id="tip" hidden></div><div id="toast" role="status" hidden></div>
+<script src="data.js"></script><script src="guides.js"></script><script src="progress.js"></script><script src="main.js"></script>
+</body></html>
